@@ -25,3 +25,12 @@
 * Failed to import Media “Metro Airport Protest 012917 - en”
 * Failed to import Media “Detroit Tonight_Group”
 * Failed to import Media “Pride”
+
+# out-3.xml
+
+* Failed to import Media “Duggan Word Cloud Mackinac”
+* Failed to import Media “Box Elder Bug”
+* Failed to import Media “LAZ Cover”
+* Failed to import Media “2017 Mayoral Debate Word Cloud”
+* Failed to import Media “FOIA Word Cloud”
+* Failed to import Media “John James”

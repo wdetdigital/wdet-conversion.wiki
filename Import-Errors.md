@@ -34,3 +34,10 @@
 * Failed to import Media “2017 Mayoral Debate Word Cloud”
 * Failed to import Media “FOIA Word Cloud”
 * Failed to import Media “John James”
+
+# out-4.xml
+
+* Failed to import Media “Slavery Adverts 2”
+* Failed to import Media “HMF19_Logo”
+* Failed to import Media “standardized testing”
+* Failed to import Media “Acoustic Cafe Thumbnail”

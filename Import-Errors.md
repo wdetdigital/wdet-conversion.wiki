@@ -11,3 +11,17 @@
 * Failed to import Media “Mackinac reporters roundup”
 * Failed to import Media “https://pbs.twimg.com/media/BW-Zd_FCUAApoYu.jpg:large”
 * Failed to import Media “Robert Livernois”
+
+# out-2.xml
+
+* Failed to import Media “Gretchen Whitmer”
+* Failed to import Media “Mitsubishi”
+* Failed to import Media “castroneves”
+* Failed to import Media “Inflection Point with Lauren Shiller”
+* Failed to import Media “Chair 122316 - jv”
+* Failed to import Media “Cookbook Radio 112316 - jv”
+* Failed to import Media “SOTS Word Cloud 2011 to 2016”
+* Failed to import Media “2017 SOTS Word Cloud”
+* Failed to import Media “Metro Airport Protest 012917 - en”
+* Failed to import Media “Detroit Tonight_Group”
+* Failed to import Media “Pride”

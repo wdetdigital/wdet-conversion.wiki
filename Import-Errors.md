@@ -41,3 +41,7 @@
 * Failed to import Media “HMF19_Logo”
 * Failed to import Media “standardized testing”
 * Failed to import Media “Acoustic Cafe Thumbnail”
+
+# out-5.xml
+
+Importing...

@@ -1,46 +1,46 @@
 # out-0.xml
 
-* Failed to import Media “Nina Totenberg / NPR”
+* Failed to import Media “Nina Totenberg / NPR” _resolved_
 
 # out-1.xml
 
-* Post “Enter to Win: Cirque Ziva” already exists.
-* Failed to import Media “Michigan.Detroit.NAmerica.Map”
-* Failed to import Media “Governor General David Johnston 042815”
-* Failed to import Media “Dingell Romney”
-* Failed to import Media “Mackinac reporters roundup”
-* Failed to import Media “https://pbs.twimg.com/media/BW-Zd_FCUAApoYu.jpg:large”
-* Failed to import Media “Robert Livernois”
+* Post “Enter to Win: Cirque Ziva” already exists. _no need to update_
+* Failed to import Media “Michigan.Detroit.NAmerica.Map”_no need to update_
+* Failed to import Media “Governor General David Johnston 042815” _resolved_
+* Failed to import Media “Dingell Romney” _resolved_
+* Failed to import Media “Mackinac reporters roundup” _resolved_
+* Failed to import Media “https://pbs.twimg.com/media/BW-Zd_FCUAApoYu.jpg:large” _resolved_
+* Failed to import Media “Robert Livernois” _resolved_
 
 # out-2.xml
 
-* Failed to import Media “Gretchen Whitmer”
-* Failed to import Media “Mitsubishi”
-* Failed to import Media “castroneves”
-* Failed to import Media “Inflection Point with Lauren Shiller”
-* Failed to import Media “Chair 122316 - jv”
-* Failed to import Media “Cookbook Radio 112316 - jv”
-* Failed to import Media “SOTS Word Cloud 2011 to 2016”
-* Failed to import Media “2017 SOTS Word Cloud”
-* Failed to import Media “Metro Airport Protest 012917 - en”
-* Failed to import Media “Detroit Tonight_Group”
-* Failed to import Media “Pride”
+* Failed to import Media “Gretchen Whitmer” _no need to update_
+* Failed to import Media “Mitsubishi” _no need to update_
+* Failed to import Media “castroneves” _no need to update_
+* Failed to import Media “Inflection Point with Lauren Shiller” _resolved_
+* Failed to import Media “Chair 122316 - jv” _no need to update_
+* Failed to import Media “Cookbook Radio 112316 - jv” _resolved_
+* Failed to import Media “SOTS Word Cloud 2011 to 2016” _resolved_
+* Failed to import Media “2017 SOTS Word Cloud” _resolved_
+* Failed to import Media “Metro Airport Protest 012917 - en” _resolved_
+* Failed to import Media “Detroit Tonight_Group” _resolved_
+* Failed to import Media “Pride” _resolved_
 
 # out-3.xml
 
-* Failed to import Media “Duggan Word Cloud Mackinac”
-* Failed to import Media “Box Elder Bug”
-* Failed to import Media “LAZ Cover”
-* Failed to import Media “2017 Mayoral Debate Word Cloud”
-* Failed to import Media “FOIA Word Cloud”
-* Failed to import Media “John James”
+* Failed to import Media “Duggan Word Cloud Mackinac” _resolved_
+* Failed to import Media “Box Elder Bug” _resolved_
+* Failed to import Media “LAZ Cover” _resolved_
+* Failed to import Media “2017 Mayoral Debate Word Cloud” _resolved_
+* Failed to import Media “FOIA Word Cloud” _resolved_
+* Failed to import Media “John James” _resolved_
 
 # out-4.xml
 
-* Failed to import Media “Slavery Adverts 2”
-* Failed to import Media “HMF19_Logo”
-* Failed to import Media “standardized testing”
-* Failed to import Media “Acoustic Cafe Thumbnail”
+* Failed to import Media “Slavery Adverts 2” _resolved_
+* Failed to import Media “HMF19_Logo” _resolved_
+* Failed to import Media “standardized testing” _resolved_
+* Failed to import Media “Acoustic Cafe Thumbnail” _no need to update_
 
 # out-5.xml
 

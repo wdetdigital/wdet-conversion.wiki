@@ -44,8 +44,8 @@
 
 # out-5.xml
 
-Failed to import Media “Liesl Clark Michigan EGLE Environment Great Lakes Energy jn”
-Failed to import Media “Christophe Zajac-Denek headshot bust”
+* Failed to import Media “Liesl Clark Michigan EGLE Environment Great Lakes Energy jn”
+* Failed to import Media “Christophe Zajac-Denek headshot bust”
 
 # out-6.xml
 

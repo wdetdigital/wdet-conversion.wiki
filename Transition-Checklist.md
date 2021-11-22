@@ -1,0 +1,11 @@
+## Prior to beginning
+
+1. Direct all people with write access to the old CMS to cease making changes.
+
+## Data Import
+
+1. Export data from the old database (10 minutes)
+2. Download the export (5 minutes)
+3. Import into local database for processing (4 hours - I will see about speeding this up)
+
+## Theming & Manually Created Pages

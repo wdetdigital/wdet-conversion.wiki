@@ -20,6 +20,14 @@ Task timed is 2 hours
 * Function.php
 * header.php
 
+**Import**
+* ALL Pages 
+* Elementor Templates
+* Sidebar Templates
+* All CSS
+* Function.php
+* header.php
+
 **Setup**
 SETUP Content boxes for pages.
 
@@ -27,7 +35,6 @@ SETUP Content boxes for pages.
 * Theme & Child 
 * Plugins 
 * Custom PHP
-
 
 **Feeds **
 * Provide Jacobs updated RSS list (mobile app)

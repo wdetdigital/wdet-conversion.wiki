@@ -18,6 +18,9 @@ Task timed is 2 hours
 * Sidebar Templates
 * All CSS
 
+**Setup**
+SETUP Content boxes for show pages.
+
 **Install and activate**
 * Theme & Child 
 * Plugins 

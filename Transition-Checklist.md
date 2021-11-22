@@ -12,15 +12,15 @@
 
 Task timed is 2 hours 
 ****Export:****
-ALL Pages 
-Elementor Templates
-Sidebar Templates
-All CSS
+* ALL Pages 
+* Elementor Templates
+* Sidebar Templates
+* All CSS
 
 **Install and activate**
-Theme & Child 
-Plugins 
-Custom PHP
+* Theme & Child 
+* Plugins 
+* Custom PHP
 
 **Feeds **
 UPDATE RSS list for Mobile App and NPR Digital.

@@ -9,3 +9,18 @@
 3. Import into local database for processing (4 hours - I will see about speeding this up)
 
 ## Theming & Manually Created Pages
+
+Task timed is 2 hours 
+****Export:****
+ALL Pages 
+Elementor Templates
+Sidebar Templates
+All CSS
+
+**Install and activate**
+Theme & Child 
+Plugins 
+Custom PHP
+
+**Feeds **
+UPDATE RSS list for Mobile App and NPR Digital.

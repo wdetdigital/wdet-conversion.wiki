@@ -28,5 +28,7 @@ SETUP Content boxes for pages.
 * Plugins 
 * Custom PHP
 
+
 **Feeds **
-UPDATE RSS list for Mobile App and NPR Digital.
+* Provide Jacobs updated RSS list (mobile app)
+* Update NPR Digital RSS links and log access

@@ -10,7 +10,7 @@
 
 ## Theming & Manually Created Pages
 
-Task timed is 2 hours
+Estimated time is 2.5 - 3.0 hours
 
 ****Export:****
 * ALL Pages 

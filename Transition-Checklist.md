@@ -17,9 +17,11 @@ Task timed is 2 hours
 * Elementor Templates
 * Sidebar Templates
 * All CSS
+* Function.php
+* header.php
 
 **Setup**
-SETUP Content boxes for show pages.
+SETUP Content boxes for pages.
 
 **Install and activate**
 * Theme & Child 

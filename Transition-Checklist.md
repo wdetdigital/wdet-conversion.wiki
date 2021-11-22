@@ -10,7 +10,8 @@
 
 ## Theming & Manually Created Pages
 
-Task timed is 2 hours 
+Task timed is 2 hours
+
 ****Export:****
 * ALL Pages 
 * Elementor Templates

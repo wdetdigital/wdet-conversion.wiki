@@ -10,7 +10,7 @@
 4. Generate import files (1 minute)
 5. Reset WordPress (5 minutes) (don't forget to add the media symlink)
 6. Import redirects (5 minutes) (to an import group)
-7. Import users, categories, tags, and settings (1 minute)
+7. Import users, categories, tags, and settings (2 minutes)
 
 ## Theming & Manually Created Pages
 

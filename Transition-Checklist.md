@@ -10,6 +10,7 @@
 4. Generate import files (1 minute)
 5. Reset WordPress (5 minutes)
 6. Import redirects (5 minutes)
+7. Import users, categories, tags, and settings (1 minute)
 
 ## Theming & Manually Created Pages
 

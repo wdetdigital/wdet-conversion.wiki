@@ -7,6 +7,9 @@
 1. Export data from the old database (10 minutes)
 2. Download the export (5 minutes)
 3. Import into local database for processing (4 hours - I will see about speeding this up)
+4. Generate import files (1 minute)
+5. Reset WordPress (5 minutes)
+6. Import redirects (5 minutes)
 
 ## Theming & Manually Created Pages
 

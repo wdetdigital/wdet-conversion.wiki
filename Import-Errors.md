@@ -1,8 +1,22 @@
-# out-0.xml
+# 2021-11-23 Import
+
+Only new issues are listed.
+
+## out-00.xml
+
+No issues.
+
+## out-01.xml
+
+* Failed to import Media “wdet/post/mp3/2015/03/11/911_for_Potholes_KiOSHZU.mp2”
+
+# Prior Import
+
+## out-0.xml
 
 * Failed to import Media “Nina Totenberg / NPR” _resolved_
 
-# out-1.xml
+## out-1.xml
 
 * Post “Enter to Win: Cirque Ziva” already exists. _no need to update_
 * Failed to import Media “Michigan.Detroit.NAmerica.Map”_no need to update_
@@ -12,7 +26,7 @@
 * Failed to import Media “https://pbs.twimg.com/media/BW-Zd_FCUAApoYu.jpg:large” _resolved_
 * Failed to import Media “Robert Livernois” _resolved_
 
-# out-2.xml
+## out-2.xml
 
 * Failed to import Media “Gretchen Whitmer” _no need to update_
 * Failed to import Media “Mitsubishi” _no need to update_
@@ -26,7 +40,7 @@
 * Failed to import Media “Detroit Tonight_Group” _resolved_
 * Failed to import Media “Pride” _resolved_
 
-# out-3.xml
+## out-3.xml
 
 * Failed to import Media “Duggan Word Cloud Mackinac” _resolved_
 * Failed to import Media “Box Elder Bug” _resolved_
@@ -35,18 +49,18 @@
 * Failed to import Media “FOIA Word Cloud” _resolved_
 * Failed to import Media “John James” _resolved_
 
-# out-4.xml
+## out-4.xml
 
 * Failed to import Media “Slavery Adverts 2” _resolved_
 * Failed to import Media “HMF19_Logo” _resolved_
 * Failed to import Media “standardized testing” _resolved_
 * Failed to import Media “Acoustic Cafe Thumbnail” _no need to update_
 
-# out-5.xml
+## out-5.xml
 
 * Failed to import Media “Liesl Clark Michigan EGLE Environment Great Lakes Energy jn”
 * Failed to import Media “Christophe Zajac-Denek headshot bust”
 
-# out-6.xml
+## out-6.xml
 
 No issues

@@ -9,8 +9,8 @@
 3. Import into local database for processing (4 hours - I will see about speeding this up)
 4. Generate import files (1 minute)
 5. Reset WordPress (5 minutes) (don't forget to add the media symlink and clear the tmp directory)
-6. Import redirects (10 minutes) (to an import group)
-7. Import users, categories, tags, and settings (2 minutes)
+6. Import redirects (5 minutes) (to an import group)
+7. Import users, categories, tags, and settings (5 minutes)
 8. Import posts and attachments:
    1. Part 1 - 15 minutes
 

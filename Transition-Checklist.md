@@ -12,8 +12,8 @@
 6. Import redirects (5 minutes) (to an import group)
 7. Import users, categories, tags, and settings (5 minutes)
 8. Import posts and attachments:
-   1. Part 1 - 15 minutes
-   2. Part 2 - 15 minutes
+   1. Part 1 - 20 minutes
+   2. Part 2 - 20 minutes
 
 ## Theming & Manually Created Pages
 

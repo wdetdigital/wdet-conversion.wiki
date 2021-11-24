@@ -1,6 +1,6 @@
 # 2021-11-23 Import
 
-Only new issues are listed.
+Only new issues are listed. Issues with .m4a and .mp2 files will be resolved once https://github.com/arsmentis/wdet-conversion/issues/89 is closed.
 
 ## out-00.xml
 
@@ -58,6 +58,10 @@ Unknown.
 ## out-09.xml
 
 * Failed to import Media “wdet/post/mp3/2020/11/19/LITTLE_RICHARD_TRIBUTE.m4a”
+
+## out-10.xml
+
+* Failed to import Media “wdet/post/mp3/2021/02/05/audio_only_z4KG9U6.m4a”
 
 # Prior Import
 

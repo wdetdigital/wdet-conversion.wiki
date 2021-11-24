@@ -14,6 +14,7 @@
 8. Import posts and attachments:
    1. Part 1 - 20 minutes
    2. Part 2 - 20 minutes
+   3. Part 3 - 20 minutes
 
 ## Theming & Manually Created Pages
 

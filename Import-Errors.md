@@ -12,7 +12,7 @@ No issues.
 
 ## out-02.xml
 
-* Failed to import Media “wdet/post/mp3/2016/01/27/ford_japan_2way.mp2
+* Failed to import Media “wdet/post/mp3/2016/01/27/ford_japan_2way.mp2"
 
 ## out-03.xml
 

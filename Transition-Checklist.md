@@ -20,6 +20,7 @@
    6. Part 6 - unknown
    7. Part 7 - unknown
    8. Part 8 - 30 minutes
+   9. Part 9 - 20 minutes
 
 ## Theming & Manually Created Pages
 

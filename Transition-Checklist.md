@@ -11,7 +11,7 @@
 5. Reset WordPress (5 minutes) (don't forget to add the media symlink and make sure copy is changed to rename in the wordpress importer)
 6. Import redirects (5 minutes) (to an import group)
 7. Import users, categories, tags, and settings (5 minutes)
-8. Import posts and attachments:
+8. Import posts and attachments (estimated 4 hours):
    1. Part 1 - 20 minutes
    2. Part 2 - 20 minutes
    3. Part 3 - 20 minutes
@@ -22,6 +22,7 @@
    8. Part 8 - 30 minutes
    9. Part 9 - 20 minutes
    10. Part 10 - 30 minutes
+   11. Part 11 - unknown (but shorter, likely 10 minutes)
 
 ## Theming & Manually Created Pages
 

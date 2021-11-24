@@ -35,6 +35,26 @@ Unknown.
 
 * Failed to import Media “wdet/post/mp3/2019/06/28/nprone_wdetnewscast.mp4.m4a”
 
+## out-08.xml
+
+* Failed to import Media “wdet/post/mp3/2019/08/05/SECRET_INGREDIENT_DET_DIRT_Monday_Tuesday.m4a”
+* Failed to import Media “wdet/post/mp3/2019/08/07/BEER_RULE_FEATURE_UPDATE_NRpEKqJ.m4a”
+* Failed to import Media “wdet/post/mp3/2019/08/17/CULT_SHIFT_AD_RESTO.m4a”
+* Failed to import Media “wdet/post/mp3/2019/08/17/CULT_SHIFT_AD_EMMA_GUZMAN.m4a”
+* Failed to import Media “wdet/post/mp3/2019/09/08/RYAN_NEAL_FOR_WEB.m4a”
+* Failed to import Media “wdet/post/mp3/2019/09/18/MIKE_HALLORAN_MASTER.m4a”
+* Failed to import Media “wdet/post/mp3/2019/09/24/DOG_STORY_LONG_FOR_WEB.m4a”
+* Failed to import Media “wdet/post/mp3/2019/10/09/SECRET_INGREDIENT_MAGNET.m4a”
+* Failed to import Media “wdet/post/mp3/2019/10/09/CULT_SHIFT_AD_MILES_DAVIS.m4a”
+* Failed to import Media “wdet/post/mp3/2019/10/18/RASHIDA_TLAIB_ON_CUMMINGS_2-WAY_10-17.m4a”
+* Failed to import Media “wdet/post/mp3/2019/10/23/CULT_SHIFT_AD_STOP_MAKING_SENSE_TWO.m4a”
+* Failed to import Media “wdet/post/mp3/2019/11/08/DETROIT_CITY_COUNCILMAN_GABE_LELAND.m4a”
+* Failed to import Media “wdet/post/mp3/2019/12/17/MARVIN_GAYE_WEB.m4a”
+* Failed to import Media “wdet/post/mp3/2020/01/02/CULT_SHIFT_AD_WINGMAN.m4a”
+* Failed to import Media “wdet/post/mp3/2020/01/02/CULT_SHIFT_AD_SANTO_SANTO.m4a”
+* Failed to import Media “wdet/post/mp3/2020/01/26/SECRET_ING_WHITE_WOLF.m4a”
+* Failed to import Media “wdet/post/mp3/2020/02/12/SECRET_ING_RESTAURANT_PREVIEW.m4a”
+
 # Prior Import
 
 ## out-0.xml

@@ -23,6 +23,10 @@ No issues.
 
 No new issues.
 
+## out-05.xml
+
+* Failed to import Media “wdet/post/mp3/2017/06/08/nprone_wdetnewscast.mp4.m4a”
+
 # Prior Import
 
 ## out-0.xml

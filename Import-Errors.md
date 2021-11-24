@@ -12,7 +12,12 @@ No issues.
 
 ## out-02.xml
 
-* Failed to import Media “wdet/post/mp3/2016/01/27/ford_japan_2way.mp2”
+* Failed to import Media “wdet/post/mp3/2016/01/27/ford_japan_2way.mp2”https://github.com/arsmentis/wdet-conversion/wiki/Import-Errors
+
+## out-03.xml
+
+* Failed to import Media “wdet/post/mp3/2016/03/24/dps-money.pk”
+* Failed to import Media “wdet/post/mp3/2016/08/03/A2TC_3.mp2”
 
 # Prior Import
 

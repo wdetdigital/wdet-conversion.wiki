@@ -31,6 +31,10 @@ No new issues.
 
 Unknown.
 
+## out-07.xml
+
+* Failed to import Media “wdet/post/mp3/2019/06/28/nprone_wdetnewscast.mp4.m4a”
+
 # Prior Import
 
 ## out-0.xml

@@ -7,6 +7,20 @@
 1. Export data from the old database (10 minutes)
 2. Download the export (5 minutes)
 3. Import into local database for processing (4 hours - I will see about speeding this up)
+   1. auth_user
+   2. taggit_tag
+   3. taggit_taggeditem
+   4. django_redirect
+   5. wdet_post
+   6. wdet_post_authors
+   7. wdet_show
+   8. wdet_post_shows
+   9. wdet_series
+   10. wdet_post_series_set
+   11. wdet_topic
+   12. wdet_post_topics
+   13. wdet_person
+   14. wdet_asset
 4. Generate import files (1 minute)
 5. Reset WordPress (5 minutes) (don't forget to add the media symlink and make sure copy is changed to rename in the wordpress importer)
 6. Import redirects (5 minutes) (to an import group)

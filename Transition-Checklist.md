@@ -4,6 +4,8 @@
 
 ## Data Import
 
+Total estimated time to complete: 5 hours.
+
 1. Export data from the old database (10 minutes)
 2. Download the export (5 minutes)
 3. Import into local database for processing (4 hours - I will see about speeding this up)

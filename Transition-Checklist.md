@@ -71,3 +71,15 @@ SETUP Content boxes for pages.
 **Feeds **
 * Provide Jacobs updated RSS list (mobile app)
 * Update NPR Digital RSS links and log access
+
+## Pre-Launch Content Review
+* Homepage layout
+* Header/Global Nav
+* Footer
+* Sidebars
+* Verify post information
+* Headline, Audio Player, Featured Image, Byline, Publish Date, Categories, Inline Image, Author
+* Verify that shows/podcasts/series categories are linking to the pages, not the blogs
+* Check show, podcast and series landing pages
+* Update shows, podcasts and series to have related content modules
+

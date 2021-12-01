@@ -78,7 +78,7 @@ SETUP Content boxes for pages.
 * Footer
 * Sidebars
 * Verify post information
-* Headline, Audio Player, Featured Image, Byline, Publish Date, Categories, Inline Image, Author
+_* Headline, Audio Player, Featured Image, Byline, Publish Date, Lead-In (excerpt), Categories, Inline Image, Author_
 * Verify that shows/podcasts/series categories are linking to the pages, not the blogs
 * Check show, podcast and series landing pages
 * Update shows, podcasts and series to have related content modules

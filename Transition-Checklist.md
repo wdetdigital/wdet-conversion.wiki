@@ -72,7 +72,7 @@ SETUP Content boxes for pages.
 * Provide Jacobs updated RSS list (mobile app)
 * Update NPR Digital RSS links and log access
 
-## Pre-Launch Content Review
+## Pre-Launch Content Review - estimated time: 1.5 - 2 hours
 * Homepage layout
 * Header/Global Nav
 * Footer

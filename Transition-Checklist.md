@@ -39,6 +39,7 @@ Total estimated time to complete: 5 hours.
    9. Part 9 - 20 minutes
    10. Part 10 - 30 minutes
    11. Part 11 - unknown (but shorter, likely 10 minutes)
+9. Update author plugin boxed layout to use short_bio.
 
 ## Theming & Manually Created Pages
 

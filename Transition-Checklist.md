@@ -25,7 +25,7 @@ Total estimated time to complete: 5 hours.
    14. wdet_asset
 4. Generate import files (1 minute)
 5. Reset WordPress (5 minutes) (don't forget to add the media symlink and make sure copy is changed to rename in the wordpress importer)
-6. Sync the media folder
+6. Sync the media folder (5 minutes)
 7. Import redirects (5 minutes) (to an import group)
 8. Import users, categories, tags, and settings (5 minutes)
 9. Import posts and attachments (estimated 4 hours):

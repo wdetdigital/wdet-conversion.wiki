@@ -1,3 +1,15 @@
+# 2021-12-16 Import
+
+Only new issues are listed.
+
+## out-00.xml
+
+No issues.
+
+## out-01.xml
+
+No issues.
+
 # 2021-11-23 Import
 
 Only new issues are listed. Issues with .m4a and .mp2 files will be resolved once https://github.com/arsmentis/wdet-conversion/issues/89 is closed.

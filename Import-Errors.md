@@ -1,4 +1,4 @@
-# 2021-12-16 Import
+# 2021-12-16 Importhttps://www.npmjs.com/package/qrcode#options
 
 Only new issues are listed.
 
@@ -37,6 +37,10 @@ No new issues.
 ## out-08.xml
 
 * Failed to import Media “wdet/post/mp3/2019/08/17/CULT_SHIFT_AD_RESTO.m4a”
+
+## out-09.xml
+
+No issues.
 
 # 2021-11-23 Import
 

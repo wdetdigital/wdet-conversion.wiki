@@ -1,4 +1,4 @@
-# 2021-12-16 Importhttps://www.npmjs.com/package/qrcode#options
+# 2021-12-16 Import
 
 Only new issues are listed.
 

@@ -75,13 +75,17 @@ SETUP Content boxes for pages.
 * Update NPR Digital RSS links and log access
 
 ## Pre-Launch Content Review - estimated time: 1.5 - 2 hours
+* Update Customizer - 20 minutes
+* Non-post reviews - 40 minutes
 * Homepage layout
 * Header/Global Nav
 * Footer
 * Sidebars
-* Verify post information
+* Check show, podcast and series landing pages
+
+* Verify post information - 50 minutes
 _* Headline, Audio Player, Featured Image, Byline, Publish Date, Lead-In (excerpt), Categories, Inline Image, Author_
 * Verify that shows/podcasts/series categories are linking to the pages, not the blogs
-* Check show, podcast and series landing pages
+
 * Update shows, podcasts and series to have related content modules
 

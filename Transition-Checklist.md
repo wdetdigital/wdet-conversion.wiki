@@ -73,7 +73,8 @@ SETUP Content boxes for pages.
 **Feeds **
 * Provide Jacobs updated RSS list (mobile app)
 * Update NPR Digital RSS links and log access
-
+## User Access Updates - estimated time: 5 minutes
+* Convert website "subscribers" to "authors" based on website user list
 ## Pre-Launch Content Review - estimated time: 1.5 - 2 hours
 * Update Customizer - 20 minutes
 * Non-post reviews - 40 minutes

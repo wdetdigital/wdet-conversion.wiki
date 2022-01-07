@@ -78,6 +78,7 @@ SETUP Content boxes for pages.
 ## Pre-Launch Content Review - estimated time: 1.5 - 2 hours
 * Update Customizer - 20 minutes
 * Non-post reviews - 40 minutes
+* Verify fonts
 * Homepage layout
 * Header/Global Nav
 * Footer

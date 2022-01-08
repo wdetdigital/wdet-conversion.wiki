@@ -42,7 +42,7 @@ Total estimated time to complete: 5 hours.
    11. Part 11 - unknown (but shorter, likely 10 minutes)
 10. Update author plugin boxed layout to use short_bio.
 11. Remove proxy and fastcgi timeout overrides from /etc/nginx/conf.d/wdetcms.conf
-12. Reset max_execution_time and memory_limit to defaults.
+12. Reset max_execution_time and memory_limit to defaults in php.ini
 
 ## Theming & Manually Created Pages
 
